@@ -76,3 +76,4 @@ Trained for `30000` / `30000` steps on CelebA (32x32), converging closely to the
 
 ## Sample Generation
 ![Inference](assets/sample.png)
+![Inference](assets/morph_slerp_120f_5s.mp4)
